@@ -1,0 +1,100 @@
+:root {
+  /* Primary Colors */
+  --color-primary: #00C48C;
+  --color-primary-hover: #00A87A;
+  --color-primary-light: #E6FAF3;
+  --color-primary-bg: #F0FDF9;
+
+  /* Neutral Colors */
+  --color-text-dark: #1A1A2E;
+  --color-text-body: #4A4A68;
+  --color-text-secondary: #8E8EA9;
+  --color-text-muted: #B0B0C8;
+
+  /* Backgrounds */
+  --color-bg-white: #FFFFFF;
+  --color-bg-page: #FAFAFA;
+  --color-bg-light: #F8F8FC;
+  --color-bg-hover: #F5F5FA;
+
+  /* Borders */
+  --color-border: #E8E8EF;
+  --color-border-light: #F0F0F5;
+
+  /* Status Colors */
+  --color-active-deal: #00C48C;
+  --color-active-deal-bg: #E6FAF3;
+  --color-in-market: #00C48C;
+  --color-in-market-bg: #E6FAF3;
+  --color-expiring: #FF6B35;
+  --color-expiring-bg: #FFF0E9;
+  --color-likely-buy: #00C48C;
+  --color-likely-buy-bg: #E6FAF3;
+  --color-industry: #2563EB;
+  --color-industry-bg: #EFF6FF;
+
+  /* Danger/Red */
+  --color-red: #FF3B3B;
+  --color-red-bg: #FFE9E9;
+
+  /* Orange accent */
+  --color-orange: #FF8C00;
+  --color-orange-bg: #FFF3E0;
+
+  /* Sidebar */
+  --sidebar-width: 220px;
+  --sidebar-collapsed-width: 60px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+  --spacing-3xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 16px;
+  --radius-full: 50%;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.03);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Z-index */
+  --z-sidebar: 100;
+  --z-header: 50;
+  --z-modal: 1000;
+  --z-overlay: 999;
+}

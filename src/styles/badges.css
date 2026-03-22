@@ -1,0 +1,83 @@
+/* Status Badges */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.status-badge.active-deal {
+  color: var(--color-active-deal);
+  background: var(--color-active-deal-bg);
+}
+
+.status-badge.in-market {
+  color: var(--color-in-market);
+  background: var(--color-in-market-bg);
+}
+
+.status-badge.in-market::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--color-in-market);
+}
+
+.status-badge.expiring-soon {
+  color: var(--color-expiring);
+  background: var(--color-expiring-bg);
+}
+
+.status-badge.likely-to-buy {
+  color: var(--color-likely-buy);
+  background: var(--color-likely-buy-bg);
+}
+
+/* Industry Badge */
+.industry-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-industry);
+  background: var(--color-industry-bg);
+  white-space: nowrap;
+}
+
+/* Tag Badges (Football, Professional, etc.) */
+.tag-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-border-light);
+}
+
+/* Sportswear badge */
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+}
